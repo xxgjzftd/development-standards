@@ -25,7 +25,7 @@ description: 在进行软件项目的开发、修改、测试、评审、文档�
 | `rules/unit-test-code.md` | 单元测试代码规则 |
 | `rules/writing.md` | 写作规则 |
 | `rules/documents/common.md` | 文档通用规则 |
-| `rules/documents/requirements.md` | 需求文档规则 |
+| `rules/documents/product.md` | 产品文档规则 |
 | `rules/documents/architecture.md` | 架构文档规则 |
 | `rules/documents/testing.md` | 系统测试文档规则 |
 | `rules/documents/concepts.md` | 概念表规则 |
