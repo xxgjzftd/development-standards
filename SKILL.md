@@ -1,6 +1,6 @@
 ---
 name: development-standards
-description: 在进行软件项目的开发、修改、测试、评审、文档编写、项目接入等工作时使用，内含完整与精简开发流程以及项目文档、代码、写作规则。
+description: 在进行软件开发相关工作时使用。
 ---
 
 # 开发规范
