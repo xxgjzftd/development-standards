@@ -30,5 +30,7 @@ description: 在进行软件项目的开发、修改、测试、评审、文档�
 | `rules/documents/testing.md` | 系统测试文档规则 |
 | `rules/documents/concepts.md` | 概念表规则 |
 | `rules/documents/conventions.md` | 工程约定规则 |
+| `examples/application/` | 应用文档示例 |
+| `examples/library/` | 库文档示例 |
 
 `rules/` 下文件统称技能规则，`rules/documents/` 下文件统称文档规则。
