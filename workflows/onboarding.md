@@ -1,7 +1,7 @@
 # 已有项目接入流程
 
 接入的目标是为没有文档的已有项目补齐当前状态的项目文档，不修改现有代码，之后采用完整开发流程或精简开发流程迭代。
-子代理 prompt 的写法按 `references/workflow.md` 的子代理 prompt 一节执行。
+子代理 prompt 的写法按 `workflows/development.md` 的子代理 prompt 一节执行。
 
 ## 步骤
 

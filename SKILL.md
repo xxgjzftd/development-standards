@@ -12,15 +12,15 @@ description: 在进行软件项目的开发、修改、测试、评审、文档�
 
 ## 使用方式
 
-读取 `references/workflow.md`，按其指导执行。如果为已有项目首次接入，先读取 `references/onboarding.md`。
+读取 `workflows/development.md`，按其指导执行。如果为已有项目首次接入，先读取 `workflows/onboarding.md`。
 
 ## 文件索引
 
 | 文件 | 内容 |
 | --- | --- |
-| `references/workflow.md` | 开发流程 |
-| `references/onboarding.md` | 已有项目接入流程 |
-| `references/final-review.md` | 最终评审流程 |
+| `workflows/development.md` | 开发流程 |
+| `workflows/onboarding.md` | 已有项目接入流程 |
+| `workflows/final-review.md` | 最终评审流程 |
 | `rules/code.md` | 代码规则 |
 | `rules/unit-test-code.md` | 单元测试代码规则 |
 | `rules/writing.md` | 写作规则 |
